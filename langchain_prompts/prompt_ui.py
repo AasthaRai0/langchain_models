@@ -6,7 +6,7 @@ from langchain_core.prompts import PromptTemplate,load_prompt
 load_dotenv()
 model = ChatOpenAI()
 
-st.header('Reasearch Tool')
+st.header('My Research Tool')
 
 paper_input = st.selectbox( "Select Research Paper Name", ["Attention Is All You Need", "BERT: Pre-training of Deep Bidirectional Transformers", "GPT-3: Language Models are Few-Shot Learners", "Diffusion Models Beat GANs on Image Synthesis"] )
 
